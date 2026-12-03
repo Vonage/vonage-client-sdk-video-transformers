@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "OpenTokTransformers",
-            url: "https://s3.us-east-1.amazonaws.com/artifact.tokbox.com/rel/otkit-ios-sdk-xcframework/vonage-ios-sdk-transformers-2.36.0.zip",
-            checksum: "d55914ed64b3f3eb4c89628f01f13cb6de3b22e507602c4121edf72dac56ec79"
+            url: "https://s3.us-east-1.amazonaws.com/artifact.tokbox.com/rel/otkit-ios-sdk-xcframework/vonage-ios-sdk-transformers-2.35.2.zip",
+            checksum: "c228fb29b162a696f953d8a56470b425b82d21cc0617cf259af0fa6204234ae2"
         ),
         .target(
             name: "VonageClientSDKVideoTransformers",
