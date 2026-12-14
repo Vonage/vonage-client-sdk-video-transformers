@@ -1,0 +1,14 @@
+Package.swift
+  h_085c352282c611 16-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "37c2027e2323b66c323e6183008dd093a8de0ea3",
+  "prompts": {},
+  "humans": {
+    "h_085c352282c611": {
+      "author": "chetanvangadi <chetan.angadi@vonage.com>"
+    }
+  }
+}
